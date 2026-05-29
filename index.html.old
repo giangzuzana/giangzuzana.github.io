@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+	<meta name="Keywords" content="Giang Nguyen, CV, reseacher, 
+                soft computing, data science,
+		machine learning, deep learning,
+                cyber security,
+		information technology,
+		high performance computing" />
+	<meta name="author" content="Giang Nguyen" />
+	<title>Giang Nguyen</title>
+	<link rel="shortcut icon" type="image/x-icon"	href="favicon.ico"  /> 
+	<meta name="viewport" 	content="width=device-width, initial-scale=1.0" />
+	<link rel="stylesheet"	type="text/css"	href="style.css" media="all" />
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css?family=Kaushan+Script" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css?family=Bilbo+Swash+Caps|Dynalight|Ruthie" rel="stylesheet">
+</head>
+
+<body id="cv">
+<div id="content">
+	<div id="menu">	
+	    <div id="menulinks">
+		<img id="photo" src="images/photo.jpg">
+		<div id="logo">GIANG NGUYEN</div>
+		<a class="nav cv" href="index.html"> CV </a>
+		<a class="nav soft" href="soft.html"> Soft computing </a>        
+        	<a class="nav phd"  href="phd.html"> PhD study </a>
+	    </div>
+	</div>
+	<div id="main">
+	    <div id="page">	
+	    <h3>About me</h3>
+		<div class="indent">
+		<span id="name">doc. Ing. Giang NGUYEN, PhD.</span>
+		<br>Associate Professor of Computer Science
+		<br>
+			Faculty of Informatics and Information Technologies, 
+			Slovak University of Technology 
+			[ <a href="https://www.fiit.stuba.sk/">FIIT</a> <a href="https://www.stuba.sk/">STU</a> ]
+		<br>Ilkovičova 2, Bratislava 842 16, Slovakia 
+		<br>Email: giang.nguyen [at] stuba.sk
+		<br>
+		<br>Responsible AI and creative solving of scientific and technological problems
+		<br>Machine Learning, Deep Learning, Applied Soft Computing, Privacy and Security, NLP/IT/HPC/PDC
+        	<br><a href="https://www.linkedin.com/in/giang-nguyen-sk/" target="_blank">Linkedin</a> |
+            	    <a href="http://scholar.google.com/citations?hl=en&amp;user=IEmgzZkAAAAJ" target="_blank">Google scholar</a>
+<!--
+	<br><a href="http://ups.savba.sk/parcom/index.php" target="_blank">Department of Parallel and Distributed Information Processing</a>
+	<br>Institute of Informatics, Slovak Academy of Sciences
+	<br>Dubravska cesta 9, 845 07 Bratislava, Slovakia
+	<br>Email: giang.nguyen [at] savba.sk 
+//-->
+</div>
+
+<h3>Education and Experience</h3>
+<div class="indent">
+        docent in Applied Informatics from Slovak University of Technology
+        <br>IIA scientific qualification in Applied Informatics from Slovak Academy of Sciences
+        <br>PhD. in Applied Informatics from Slovak University of Technology
+        <br>Ing. in Information Technology from Slovak University of Technology
+	<br>
+	
+	<br>Courses at FIIT STU:
+	Intelligent System Applications [ <a href="https://github.com/FIIT-ISA/ISA-course">ISA_I</a> ] Foundations of Generative AI and Applied Machine Learning
+	
+	<br>Courses at FIIT STU:
+        Inteligentná analýza údajov     [ <a href="https://github.com/FIIT-IAU/IAU-course">IAU_B</a> ] Introduction to Data Science
+
+	<br>Courses at STU: 
+		Data Structures and Algorithms (3 years),
+		Computer Architecture (4 years), 
+		Parallel Programming (5 years)
+	<br>
+
+        <br>Founder and leader of the research group [ <a href="http://idsa.fiit.stuba.sk/">IDSA</a> ] at FIIT STU
+	<br>Chairman and member of committees
+        <br>Reviewer and editor for scientific journals, organizator of international conferences
+	<br>
+	
+	<br>IEEE Senior Member - Advancing Technology for Humanity 
+		and [ <a href="https://education.ec.europa.eu/focus-topics/stem">STEM</a> ] Education
+	<br>IEEE Computer Society
+	<br>IEEE Computational Intelligence Society
+	
+</div>	
+
+<!--
+<h3>Skills</h3>
+<div class="indent">
+	<a href="https://giangzuzana.github.io/soft.html">Applied Soft Computing</a>: 
+		data intelligence, ML/DL, computational intelligence, information technology
+	<br>Python, Keras, Tensorflow, PyTorch, Scikit-Learn, NumPy, SciPy, Pandas, StatsModels, MatplotLib ...
+	<br>Unix, Mac OS, Windows, PBS, HDFS, Apache Spark, GIS,
+	<br>Java, C++, MPI, MS Visual C, PHP, MySQL, JQuery, AJAX, CSS, responsive WD, CMS,
+	<br>Microsoft/Libre/Open Office, Latex, GIMP ...
+</div>
+--//>
+	
+</body></html>
